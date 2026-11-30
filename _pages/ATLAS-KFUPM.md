@@ -33,7 +33,7 @@ In the forthcoming **High-Luminosity LHC (HL-LHC)** era, the LHC will deliver su
 
 ### Beyond particle physics: AI and emerging technologies
 
-The scientific and technological challenges of particle physics often drive innovations with applications far beyond fundamental research. We explore how **physics-inspired artificial intelligence, anomaly detection, advanced radiation detectors, and scientific computing** can address challenges in other scientific and technological domains. We welcome interdisciplinary collaborations in areas such as medical imaging, image denoising, advanced instrumentation, high-performance computing, and AI for science, both within KFUPM and with international research institutions.
+The scientific and technological challenges of particle physics often drive innovations with applications far beyond fundamental research. We explore how **physics-inspired artificial intelligence, anomaly detection, advanced detectors, and scientific computing** can address challenges in other scientific and technological domains. We welcome interdisciplinary collaborations in areas such as medical imaging, image denoising, advanced instrumentation, high-performance computing, and AI for science, both within KFUPM and with international research institutions.
 
 ### Bridging theory and experiment
 
