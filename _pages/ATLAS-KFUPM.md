@@ -1,7 +1,7 @@
 ---
 layout: single
 title: ATLAS/CERN research group at KFUPM - Exploring the frontier of Experimental Particle Physics
-permalink: /KFUPM-ATLAS/
+permalink: /KFUPM-ATLAS
 author_profile: false
 ---
 
