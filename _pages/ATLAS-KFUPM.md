@@ -10,7 +10,7 @@ author_profile: false
 </p>
 
 <p align="center">
-  <strong>Saudi Arabia's First ATLAS Research Group at CERN</strong>
+  <strong>Saudi Arabia's First ATLAS/CERN Research Group</strong>
 </p>
 
 King Fahd University of Petroleum & Minerals (KFUPM) officially joined the **[ATLAS Collaboration](https://atlas.cern)** at CERN's **[Large Hadron Collider (LHC)](https://home.cern/science/accelerators/large-hadron-collider)** as an Associate Institute on 16 October 2026, in association with SLAC National Accelerator Laboratory at Stanford University. This marks the establishment of **Saudi Arabia's first ATLAS research group**. ATLAS is one of the largest scientific collaborations in the world, bringing together approximately 5,000 scientists, engineers, technical specialists and students from around 180 institutions to understand the fundamental building blocks of nature. ATLAS co-discovered the Higgs boson in 2012, leading to the 2013 Nobel Prize in Physics, and was among the recipients of the 2025 Breakthrough Prize in Fundamental Physics.
