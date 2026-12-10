@@ -53,7 +53,7 @@ a:focus-visible{outline:3px solid #b77a20;outline-offset:4px}
 </head>
 <body><main class="wrap">
 <header class="mast"><div class="brand">{{ page.title | escape }}</div><p class="tag">Exploring science. Inspiring curiosity.</p></header>
-<nav class="nav" aria-label="Site sections"><a href="#features">Features</a><a href="#topics">Science explained</a><a href="#people">People &amp; society</a><a href="#resources">Resources</a><a href="#jobs">Science jobs</a><a href="#news">Newsroom</a><a href="#about">About</a></nav>
+<nav class="nav" aria-label="Site sections"><a href="#features">Features</a><a href="#topics">Science explained</a><a href="#people">People &amp; society</a><a href="#resources">Resources</a><a href="#jobs">Science jobs</a><a href="#teachers">For teachers</a><a href="#internships">Internships</a><a href="#news">Newsroom</a><a href="#about">About</a></nav>
 
 <section class="hero" id="features">
 <div class="hero-copy">
@@ -110,6 +110,29 @@ a:focus-visible{outline:3px solid #b77a20;outline-offset:4px}
 <div class="res-card"><h4>Bayt.com</h4><p>The Gulf region's largest job site — research scientist listings across Saudi Arabia.</p><a class="visit" href="https://www.bayt.com/en/saudi-arabia/jobs/research-scientist-jobs/" target="_blank" rel="noopener">See current results ↗</a></div>
 <div class="res-card"><h4>GulfTalent</h4><p>Gulf-focused job board — pre-filtered search for research roles.</p><a class="visit" href="https://www.gulftalent.com/jobs?keywords=research" target="_blank" rel="noopener">See current results ↗</a></div>
 <div class="res-card"><h4>Academic Positions</h4><p>International academic job board — filter by field, country and institution type.</p><a class="visit" href="https://academicpositions.com/" target="_blank" rel="noopener">Search jobs ↗</a></div>
+</div>
+</section>
+
+<section id="teachers">
+<h2 class="section-title">Opportunities for science teachers</h2>
+<p class="section-sub">Funded programmes, workshops and professional networks for in-service science teachers — most cover travel and accommodation.</p>
+<div class="res-grid">
+<div class="res-card"><h4>CERN International Teacher Programmes</h4><p>Fully-funded 1–2 week physics programmes at CERN, Geneva, for in-service science teachers worldwide.</p><a class="visit" href="https://education-programmes.web.cern.ch/for-teachers/international-programmes/" target="_blank" rel="noopener">See current programmes ↗</a></div>
+<div class="res-card"><h4>Fermilab QuarkNet</h4><p>Hands-on particle-physics research and workshops for high-school physics teachers, part of a global outreach network.</p><a class="visit" href="https://education.fnal.gov/teacher-workshops/" target="_blank" rel="noopener">See current workshops ↗</a></div>
+<div class="res-card"><h4>Science on Stage Europe</h4><p>Network of STEM teachers across 30+ countries sharing classroom ideas; biennial festival and national chapters.</p><a class="visit" href="https://www.science-on-stage.eu/" target="_blank" rel="noopener">science-on-stage.eu ↗</a></div>
+<div class="res-card"><h4>Mawhiba</h4><p>Saudi foundation for gifted education — runs teacher training and professional-development programmes nationwide.</p><a class="visit" href="https://www.mawhiba.sa/en" target="_blank" rel="noopener">mawhiba.sa ↗</a></div>
+</div>
+</section>
+
+<section id="internships">
+<h2 class="section-title">Internships for students</h2>
+<p class="section-sub">Paid, structured research placements at major labs and universities — most open to undergraduates in their later years.</p>
+<div class="res-grid">
+<div class="res-card"><h4>CERN Summer Student Programme</h4><p>8–13 week paid placement in experimental or theoretical physics at CERN, Geneva.</p><a class="visit" href="https://careers.cern/programmes/summer-studentship/" target="_blank" rel="noopener">See current call ↗</a></div>
+<div class="res-card"><h4>CERN openlab Summer Student Programme</h4><p>9-week programme for computer-science students working on real CERN computing projects.</p><a class="visit" href="https://openlab.cern/cern-openlab-summer-student-programme/" target="_blank" rel="noopener">See current call ↗</a></div>
+<div class="res-card"><h4>DESY Summer Student Programme</h4><p>Paid summer research placement in particle, photon or astroparticle physics, Hamburg/Zeuthen, Germany.</p><a class="visit" href="https://summerstudents.desy.de/" target="_blank" rel="noopener">summerstudents.desy.de ↗</a></div>
+<div class="res-card"><h4>KAUST Saudi Summer Internship</h4><p>Research internship with KAUST faculty mentorship, for Saudi university students.</p><a class="visit" href="https://cemse.kaust.edu.sa/internship-opportunities/saudi-summer-internship-ssi" target="_blank" rel="noopener">See programme details ↗</a></div>
+<div class="res-card"><h4>Misk Hub</h4><p>Browse current internship and traineeship programmes for Saudi students across many fields.</p><a class="visit" href="https://hub.misk.org.sa/" target="_blank" rel="noopener">hub.misk.org.sa ↗</a></div>
 </div>
 </section>
 
