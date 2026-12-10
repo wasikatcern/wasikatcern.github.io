@@ -11,10 +11,10 @@ author_profile: false
 <title>{{ page.title | escape }}</title>
 <meta name="description" content="An English-language science initiative exploring discovery, people, culture and society across the Arab world, with a growing directory of real Saudi and regional science institutions and outlets.">
 <style>
-:root{--ink:#172b32;--accent:#006e69;--sand:#f5f0e6;--line:#d9dedb;--muted:#526168;--card:#fff}
-@media (prefers-color-scheme: dark){:root{--ink:#e7eeec;--accent:#5fd1c4;--sand:#132424;--line:#2b3a3a;--muted:#9fb0ad;--card:#0f1f1f}body{background:#0a1414}}
+:root{--ink:#172b32;--accent:#006e69;--sand:#f5f0e6;--line:#d9dedb;--muted:#526168;--card:#fff;--bg:#fff}
+@media (prefers-color-scheme: dark){:root{--ink:#e7eeec;--accent:#5fd1c4;--sand:#132424;--line:#2b3a3a;--muted:#9fb0ad;--card:#0f1f1f;--bg:#0a1414}}
 *{box-sizing:border-box}
-body{margin:0;color:var(--ink);font:17px/1.65 system-ui,sans-serif;background:#fff}
+body{margin:0;color:var(--ink);font:17px/1.65 system-ui,sans-serif;background:var(--bg)}
 a{color:var(--accent)}
 a:focus-visible{outline:3px solid #b77a20;outline-offset:4px}
 .wrap{max-width:1160px;margin:auto;padding:0 28px}
