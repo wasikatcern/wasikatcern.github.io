@@ -3,6 +3,9 @@ layout: doctype-wrapper
 title: Science Arabia
 permalink: /science-arabia/
 author_profile: false
+published: false
+# Moved to its own repo/site: https://github.com/wasikatcern/sciencearabia
+# Live at: https://wasikatcern.github.io/sciencearabia/
 ---
 <html lang="en">
 <head>
