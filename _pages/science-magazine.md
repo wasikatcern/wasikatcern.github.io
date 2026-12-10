@@ -4,7 +4,7 @@ title: Science Arabia
 permalink: /science-magazine/
 author_profile: false
 ---
-
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -54,7 +54,7 @@ a:focus-visible{outline:3px solid #b77a20;outline-offset:4px}
 </head>
 <body><main class="wrap">
 <header class="mast"><div class="brand">{{ page.title | escape }}</div><p class="tag">Exploring science. Inspiring curiosity.</p></header>
-<nav class="nav" aria-label="Magazine sections"><a href="#features">Features</a><a href="#topics">Science explained</a><a href="#people">People &amp; society</a><a href="#resources">Resources</a><a href="#news">Newsroom</a><a href="#about">About</a></nav>
+<nav class="nav" aria-label="Magazine sections"><a href="#features">Features</a><a href="#topics">Science explained</a><a href="#people">People &amp; society</a><a href="#resources">Resources</a><a href="#jobs">Science jobs</a><a href="#news">Newsroom</a><a href="#about">About</a></nav>
 
 <section class="hero" id="features">
 <div class="hero-copy">
@@ -70,8 +70,8 @@ a:focus-visible{outline:3px solid #b77a20;outline-offset:4px}
 <h2 class="section-title">Science explained</h2>
 <p class="section-sub">Plain-language explainers on big questions in physics, AI and the environment — some proposed, one already grounded in a real, sourced research program.</p>
 <div class="grid">
-<article class="story"><span class="eyebrow">Physics &amp; universe</span><h3>What is dark matter?</h3><p>Exploring the evidence for the invisible matter shaping our universe.</p><small>Proposed feature</small></article>
-<article class="story"><span class="eyebrow">AI &amp; discovery</span><h3>Can AI discover new laws of physics?</h3><p>How machine learning may help scientists uncover unexpected patterns in particle and astrophysics data.</p><small>Proposed feature</small></article>
+<article class="story"><span class="eyebrow">Physics &amp; universe</span><h3>What is dark matter?</h3><p>Exploring the evidence for the invisible matter shaping our universe.</p><small>Proposed feature</small><a class="src" href="https://en.wikipedia.org/wiki/Dark_matter" target="_blank" rel="noopener">Read now: Dark matter, Wikipedia ↗</a></article>
+<article class="story"><span class="eyebrow">AI &amp; discovery</span><h3>Can AI discover new laws of physics?</h3><p>How machine learning may help scientists uncover unexpected patterns in particle and astrophysics data.</p><small>Proposed feature</small><a class="src" href="https://www.quantamagazine.org/machine-scientists-distill-the-laws-of-physics-from-raw-data-20220510/" target="_blank" rel="noopener">Read now: "Machine Scientists" Distill the Laws of Physics From Raw Data, Quanta Magazine ↗</a></article>
 <article class="story"><span class="eyebrow">Environment</span><h3>Mapping the Red Sea</h3><p>In 2022 the National Center for Wildlife, KAUST's Red Sea Research Center and OceanX ran a 19-week "Decade Expedition" that mapped roughly 62,000&nbsp;km² of Saudi seabed, recovered more than 2,800 biological and genetic samples, logged 44 crewed deep-sea dives, documented new coral species and identified over 20 "blue holes" now protected as a marine reserve.</p><a class="src" href="https://www.arabnews.com/saudi-arabia/saudi-red-sea-mapping-and-biodiversity-studies-boost-marine-protection-efforts-3010409" target="_blank" rel="noopener">Source: Arab News, on the Decade Expedition findings ↗</a></article>
 </div>
 </section>
@@ -91,13 +91,26 @@ a:focus-visible{outline:3px solid #b77a20;outline-offset:4px}
 <p class="section-sub">A hand-checked directory of institutions and outlets actually covering Saudi and regional science today — the raw material this magazine draws on, so you don't have to wait for us to catch up.</p>
 <div class="res-grid">
 <div class="res-card"><h4>KAUST</h4><p>Saudi research university; home of the Red Sea Research Center and wide-ranging basic-science programs.</p><a class="visit" href="https://www.kaust.edu.sa/en/news" target="_blank" rel="noopener">kaust.edu.sa ↗</a></div>
+<div class="res-card"><h4>KFUPM Research Centers</h4><p>20+ interdisciplinary research centers spanning AI, advanced materials, hydrogen, nuclear energy and aviation &amp; space.</p><a class="visit" href="https://ri.kfupm.edu.sa/" target="_blank" rel="noopener">ri.kfupm.edu.sa ↗</a></div>
 <div class="res-card"><h4>KACST</h4><p>King Abdulaziz City for Science and Technology — Saudi Arabia's national science and technology agency.</p><a class="visit" href="https://www.kacst.gov.sa" target="_blank" rel="noopener">kacst.gov.sa ↗</a></div>
 <div class="res-card"><h4>SDAIA</h4><p>Saudi Data &amp; AI Authority — leads national data and artificial-intelligence research policy.</p><a class="visit" href="https://sdaia.gov.sa/en" target="_blank" rel="noopener">sdaia.gov.sa ↗</a></div>
 <div class="res-card"><h4>Misk Foundation</h4><p>Non-profit backing Saudi youth in science, technology and entrepreneurship.</p><a class="visit" href="https://misk.org.sa/en/" target="_blank" rel="noopener">misk.org.sa ↗</a></div>
 <div class="res-card"><h4>SESAME</h4><p>Regional synchrotron light-source facility in Jordan, run as a cross-border science collaboration.</p><a class="visit" href="https://www.sesame.org.jo/" target="_blank" rel="noopener">sesame.org.jo ↗</a></div>
 <div class="res-card"><h4>Saudi Press Agency (English)</h4><p>Saudi Arabia's official state news agency, including science, technology and research announcements.</p><a class="visit" href="https://www.spa.gov.sa/en" target="_blank" rel="noopener">spa.gov.sa ↗</a></div>
 <div class="res-card"><h4>Arab News — Science</h4><p>Daily Saudi and regional science and technology coverage.</p><a class="visit" href="https://www.arabnews.com/tag/science" target="_blank" rel="noopener">arabnews.com ↗</a></div>
-<div class="res-card"><h4>Al-Fanar Media</h4><p>Independent journalism on Arab higher education and research — funding, policy and the people doing the work.</p><a class="visit" href="https://al-fanarmedia.org/" target="_blank" rel="noopener">al-fanarmedia.org ↗</a></div>
+</div>
+</section>
+
+<section id="jobs">
+<h2 class="section-title">Science jobs</h2>
+<p class="section-sub">Rather than list specific postings, which go stale within days, these links go straight to live, pre-filtered searches — click through and you'll always see whatever is currently open, not a snapshot from whenever this page was last edited.</p>
+<div class="res-grid">
+<div class="res-card"><h4>KAUST Careers</h4><p>Direct from the source: current open positions at Saudi Arabia's flagship research university.</p><a class="visit" href="https://careers.kaust.edu.sa/" target="_blank" rel="noopener">Browse openings ↗</a></div>
+<div class="res-card"><h4>Nature Careers</h4><p>Global academic and industry science job board — filter by country, field and career stage.</p><a class="visit" href="https://www.nature.com/naturecareers/jobs" target="_blank" rel="noopener">Search jobs ↗</a></div>
+<div class="res-card"><h4>LinkedIn Jobs</h4><p>Pre-filtered search: "research scientist" roles located in Saudi Arabia.</p><a class="visit" href="https://www.linkedin.com/jobs/search/?keywords=research%20scientist&amp;location=Saudi%20Arabia" target="_blank" rel="noopener">See current results ↗</a></div>
+<div class="res-card"><h4>Bayt.com</h4><p>The Gulf region's largest job site — research scientist listings across Saudi Arabia.</p><a class="visit" href="https://www.bayt.com/en/saudi-arabia/jobs/research-scientist-jobs/" target="_blank" rel="noopener">See current results ↗</a></div>
+<div class="res-card"><h4>GulfTalent</h4><p>Gulf-focused job board — pre-filtered search for research roles.</p><a class="visit" href="https://www.gulftalent.com/jobs?keywords=research" target="_blank" rel="noopener">See current results ↗</a></div>
+<div class="res-card"><h4>Academic Positions</h4><p>International academic job board — filter by field, country and institution type.</p><a class="visit" href="https://academicpositions.com/" target="_blank" rel="noopener">Search jobs ↗</a></div>
 </div>
 </section>
 
