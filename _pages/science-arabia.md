@@ -161,6 +161,7 @@ a:focus-visible{outline:3px solid #b77a20;outline-offset:4px}
 <section id="about">
 <h2 class="section-title">About this initiative</h2>
 <p>An English-language online science initiative in development, exploring fundamental and emerging sciences and their connections to technology, history, culture, education and society. Our aim is to make scientific discoveries accessible to a global audience and highlight research across Saudi Arabia and the wider Arab world.</p>
+<p>An initiative by Dr. Wasikul Islam, Assistant Professor of Physics at KFUPM.</p>
 <p>Editorial principle: accuracy, original sources, independent coverage and transparent attribution. Every factual claim on this page links to its source.</p>
 </section>
 
