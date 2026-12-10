@@ -4,7 +4,7 @@ title: Science Arabia
 permalink: /science-magazine/
 author_profile: false
 ---
-<!doctype html>
+
 <html lang="en">
 <head>
 <meta charset="utf-8">
