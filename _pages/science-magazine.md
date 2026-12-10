@@ -103,10 +103,20 @@ a:focus-visible{outline:3px solid #b77a20;outline-offset:4px}
 
 <section id="news">
 <h2 class="section-title">Newsroom</h2>
-<div class="note">
-<p>Original, editorially reviewed stories are still in development and will appear here after review — we won't post anything we haven't checked against a primary source.</p>
-<p><strong>In the meantime:</strong> the directory above is where Arab science news is actually being published day to day. The longer-term plan is a lightweight automated process — not a human editor — that periodically scans outlets like these for Saudi- and Arab-region science stories and surfaces short, clearly attributed summaries here, always linking back to the original reporting. That pipeline does not exist yet; this note will be replaced once it's live.</p>
+<p class="section-sub">Auto-refreshed every few hours by a script that scans public feeds from outlets like the ones above and keeps science- and technology-relevant stories. Picks are by keyword match, not yet by a human editor or an AI judging relevance — so expect the occasional miss. Every item links back to the original source.</p>
+{% assign news = site.data.science_news.items %}
+{% if news and news.size > 0 %}
+<div class="grid">
+{% for n in news %}
+<article class="story"><span class="eyebrow">{{ n.source }}{% if n.pub_date %} · {{ n.pub_date }}{% endif %}</span><h3><a href="{{ n.link }}" target="_blank" rel="noopener">{{ n.title }}</a></h3><p>{{ n.summary }}</p></article>
+{% endfor %}
 </div>
+<p class="section-sub" style="margin-top:28px;font-size:13px">Last refreshed {{ site.data.science_news.generated_at }} (UTC).</p>
+{% else %}
+<div class="note">
+<p>The automated feed hasn't run yet, or didn't find anything on its last pass — check back soon, or see the Resources directory above for Arab science news being published right now.</p>
+</div>
+{% endif %}
 </section>
 
 <section id="about">
