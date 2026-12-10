@@ -1,6 +1,6 @@
 ---
 layout: null
-title: Science Magazine
+title: Science Arabia
 permalink: /science-magazine/
 author_profile: false
 ---
@@ -10,18 +10,110 @@ author_profile: false
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ page.title | escape }}</title>
-<meta name="description" content="An English-language science magazine exploring discovery, people, culture and society across the Arab world.">
+<meta name="description" content="An English-language science magazine exploring discovery, people, culture and society across the Arab world, with a growing directory of real Saudi and regional science institutions and outlets.">
 <style>
-:root{--ink:#172b32;--accent:#006e69;--sand:#f5f0e6;--line:#d9dedb;--muted:#526168}*{box-sizing:border-box}body{margin:0;color:var(--ink);font:17px/1.65 system-ui,sans-serif;background:#fff}a{color:var(--accent)}a:focus-visible{outline:3px solid #b77a20;outline-offset:4px}.wrap{max-width:1160px;margin:auto;padding:0 28px}.mast{border-top:8px solid var(--accent);padding:36px 0 22px}.brand{font:bold clamp(38px,7vw,76px)/1 Georgia,serif;letter-spacing:-.05em;margin:0}.tag{color:var(--muted);margin:8px 0 0}.nav{border-block:1px solid var(--line);padding:12px 0;display:flex;flex-wrap:wrap;gap:12px 25px}.nav a{text-decoration:none;color:var(--ink);font-size:14px;font-weight:650}.nav a:hover{text-decoration:underline}.hero{margin:28px 0 40px;background:var(--sand);display:grid;grid-template-columns:1.2fr 1fr;min-height:350px}.hero-copy{padding:clamp(24px,5vw,58px);align-self:center}.hero-art{background:#123c43;display:grid;place-items:center;min-height:250px;overflow:hidden}.hero-art svg{width:100%;height:auto;max-height:360px}.eyebrow{color:var(--accent);font-size:12px;font-weight:750;letter-spacing:.12em;text-transform:uppercase}.hero h2{font:700 clamp(32px,4.5vw,56px)/1.06 Georgia,serif;margin:14px 0}.section-title{font:700 32px/1.2 Georgia,serif;border-top:2px solid var(--ink);padding-top:16px;margin:42px 0 20px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.story{border-top:1px solid var(--line);padding:18px 0}.story h3{font:700 25px/1.22 Georgia,serif;margin:12px 0}.story p{color:var(--muted);font-size:15px}.note{background:var(--sand);padding:22px;margin:24px 0}.footer{margin-top:50px;border-top:1px solid var(--line);padding:28px 0 48px;font-size:14px;color:var(--muted)}@media(max-width:720px){.hero,.grid{grid-template-columns:1fr}.wrap{padding:0 18px}.hero-art{order:-1;min-height:180px}.hero-art svg{max-height:230px}}
+:root{--ink:#172b32;--accent:#006e69;--sand:#f5f0e6;--line:#d9dedb;--muted:#526168;--card:#fff}
+@media (prefers-color-scheme: dark){:root{--ink:#e7eeec;--accent:#5fd1c4;--sand:#132424;--line:#2b3a3a;--muted:#9fb0ad;--card:#0f1f1f}body{background:#0a1414}}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:17px/1.65 system-ui,sans-serif;background:#fff}
+a{color:var(--accent)}
+a:focus-visible{outline:3px solid #b77a20;outline-offset:4px}
+.wrap{max-width:1160px;margin:auto;padding:0 28px}
+.mast{border-top:8px solid var(--accent);padding:36px 0 22px}
+.brand{font:bold clamp(38px,7vw,76px)/1 Georgia,serif;letter-spacing:-.05em;margin:0}
+.tag{color:var(--muted);margin:8px 0 0}
+.nav{border-block:1px solid var(--line);padding:12px 0;display:flex;flex-wrap:wrap;gap:12px 25px;position:sticky;top:0;background:inherit;z-index:5}
+.nav a{text-decoration:none;color:var(--ink);font-size:14px;font-weight:650}
+.nav a:hover{text-decoration:underline}
+.hero{margin:28px 0 40px;background:var(--sand);display:grid;grid-template-columns:1.2fr 1fr;min-height:350px}
+.hero-copy{padding:clamp(24px,5vw,58px);align-self:center}
+.hero-art{background:#123c43;display:grid;place-items:center;min-height:250px;overflow:hidden}
+.hero-art svg{width:100%;height:auto;max-height:360px}
+.eyebrow{color:var(--accent);font-size:12px;font-weight:750;letter-spacing:.12em;text-transform:uppercase}
+.hero h2{font:700 clamp(32px,4.5vw,56px)/1.06 Georgia,serif;margin:14px 0}
+.section-title{font:700 32px/1.2 Georgia,serif;border-top:2px solid var(--ink);padding-top:16px;margin:42px 0 20px}
+.section-sub{color:var(--muted);margin:-10px 0 24px;max-width:70ch}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.story{border-top:1px solid var(--line);padding:18px 0}
+.story h3{font:700 25px/1.22 Georgia,serif;margin:12px 0}
+.story p{color:var(--muted);font-size:15px}
+.story .src{display:block;margin-top:10px;font-size:12.5px;color:var(--muted)}
+.res-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.res-card{border:1px solid var(--line);border-radius:10px;padding:16px 18px;background:var(--card)}
+.res-card h4{margin:0 0 6px;font:700 17px/1.3 Georgia,serif}
+.res-card p{margin:0;color:var(--muted);font-size:13.5px}
+.res-card a.visit{display:inline-block;margin-top:10px;font-size:12.5px;font-weight:700;text-decoration:none}
+.res-card a.visit:hover{text-decoration:underline}
+.note{background:var(--sand);padding:22px;margin:24px 0;border-radius:6px}
+.note p{margin:0 0 10px}
+.note p:last-child{margin-bottom:0}
+.footer{margin-top:50px;border-top:1px solid var(--line);padding:28px 0 48px;font-size:14px;color:var(--muted)}
+@media(max-width:720px){.hero,.grid{grid-template-columns:1fr}.res-grid{grid-template-columns:1fr 1fr}.wrap{padding:0 18px}.hero-art{order:-1;min-height:180px}.hero-art svg{max-height:230px}}
+@media(max-width:480px){.res-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body><main class="wrap">
 <header class="mast"><div class="brand">{{ page.title | escape }}</div><p class="tag">Exploring science. Inspiring curiosity.</p></header>
-<nav class="nav" aria-label="Magazine sections"><a href="#features">Features</a><a href="#topics">Science explained</a><a href="#people">People &amp; society</a><a href="#news">Newsroom</a><a href="#about">About</a></nav>
-<section class="hero" id="features"><div class="hero-copy"><span class="eyebrow">A new science magazine · In development</span><h2>Science without boundaries.</h2><p>Exploring scientific discoveries, the people behind them, and their connections to culture and everyday life — from Arabia to the world.</p><a href="#about">Discover our mission</a></div><div class="hero-art"><svg viewBox="0 0 420 320" role="img" aria-label="Abstract illustration of intersecting orbits"><g fill="none" stroke="#77c9bc" stroke-width="1.5"><circle cx="210" cy="160" r="118"/><circle cx="210" cy="160" r="85"/><ellipse cx="210" cy="160" rx="170" ry="52" transform="rotate(35 210 160)"/><ellipse cx="210" cy="160" rx="170" ry="52" transform="rotate(-35 210 160)"/><ellipse cx="210" cy="160" rx="170" ry="52" transform="rotate(90 210 160)"/></g><g fill="#f0cb87"><circle cx="210" cy="160" r="9"/><circle cx="111" cy="93" r="5"/><circle cx="346" cy="245" r="6"/><circle cx="210" cy="42" r="4"/></g></svg></div></section>
-<section id="topics"><h2 class="section-title">Science explained</h2><div class="grid"><article class="story"><span class="eyebrow">Physics &amp; universe</span><h3>What is dark matter?</h3><p>Exploring the evidence for the invisible matter shaping our universe.</p><small>Proposed feature</small></article><article class="story"><span class="eyebrow">AI &amp; discovery</span><h3>Can AI discover new laws of physics?</h3><p>How machine learning may help scientists uncover unexpected patterns.</p><small>Proposed feature</small></article><article class="story"><span class="eyebrow">Environment</span><h3>Exploring the Red Sea</h3><p>Science at the intersection of marine life, climate and conservation.</p><small>Proposed feature</small></article></div></section>
-<section id="people"><h2 class="section-title">People &amp; society</h2><div class="grid"><article class="story"><span class="eyebrow">In conversation</span><h3>Meet the scientists</h3><p>Interviews with researchers across the Arab world.</p></article><article class="story"><span class="eyebrow">History &amp; culture</span><h3>Science through time</h3><p>From historical discoveries to contemporary research.</p></article><article class="story"><span class="eyebrow">Gallery</span><h3>Science in pictures</h3><p>Photography and illustrations from the frontiers of discovery.</p></article></div></section>
-<section id="news"><h2 class="section-title">Newsroom</h2><div class="note">Our research news section is in development. Verified stories will appear here following editorial review.</div></section>
-<section id="about"><h2 class="section-title">About the magazine</h2><p>An English-language online science magazine in development, exploring fundamental and emerging sciences and their connections to technology, history, culture, education and society. Our aim is to make scientific discoveries accessible to a global audience and highlight research across Saudi Arabia and the wider Arab world.</p><p>Editorial principle: accuracy, original sources, independent coverage and transparent attribution.</p></section>
+<nav class="nav" aria-label="Magazine sections"><a href="#features">Features</a><a href="#topics">Science explained</a><a href="#people">People &amp; society</a><a href="#resources">Resources</a><a href="#news">Newsroom</a><a href="#about">About</a></nav>
+
+<section class="hero" id="features">
+<div class="hero-copy">
+<span class="eyebrow">A new science magazine · In development</span>
+<h2>Science without boundaries.</h2>
+<p>Exploring scientific discoveries, the people behind them, and their connections to culture and everyday life — from Arabia to the world. Below is a growing, hand-checked directory of real institutions and outlets actually publishing Arab science right now, alongside original explainers in progress.</p>
+<a href="#resources">Explore the directory</a>
+</div>
+<div class="hero-art"><svg viewBox="0 0 420 320" role="img" aria-label="Abstract illustration of intersecting orbits"><g fill="none" stroke="#77c9bc" stroke-width="1.5"><circle cx="210" cy="160" r="118"/><circle cx="210" cy="160" r="85"/><ellipse cx="210" cy="160" rx="170" ry="52" transform="rotate(35 210 160)"/><ellipse cx="210" cy="160" rx="170" ry="52" transform="rotate(-35 210 160)"/><ellipse cx="210" cy="160" rx="170" ry="52" transform="rotate(90 210 160)"/></g><g fill="#f0cb87"><circle cx="210" cy="160" r="9"/><circle cx="111" cy="93" r="5"/><circle cx="346" cy="245" r="6"/><circle cx="210" cy="42" r="4"/></g></svg></div>
+</section>
+
+<section id="topics">
+<h2 class="section-title">Science explained</h2>
+<p class="section-sub">Plain-language explainers on big questions in physics, AI and the environment — some proposed, one already grounded in a real, sourced research program.</p>
+<div class="grid">
+<article class="story"><span class="eyebrow">Physics &amp; universe</span><h3>What is dark matter?</h3><p>Exploring the evidence for the invisible matter shaping our universe.</p><small>Proposed feature</small></article>
+<article class="story"><span class="eyebrow">AI &amp; discovery</span><h3>Can AI discover new laws of physics?</h3><p>How machine learning may help scientists uncover unexpected patterns in particle and astrophysics data.</p><small>Proposed feature</small></article>
+<article class="story"><span class="eyebrow">Environment</span><h3>Mapping the Red Sea</h3><p>In 2022 the National Center for Wildlife, KAUST's Red Sea Research Center and OceanX ran a 19-week "Decade Expedition" that mapped roughly 62,000&nbsp;km² of Saudi seabed, recovered more than 2,800 biological and genetic samples, logged 44 crewed deep-sea dives, documented new coral species and identified over 20 "blue holes" now protected as a marine reserve.</p><a class="src" href="https://www.arabnews.com/saudi-arabia/saudi-red-sea-mapping-and-biodiversity-studies-boost-marine-protection-efforts-3010409" target="_blank" rel="noopener">Source: Arab News, on the Decade Expedition findings ↗</a></article>
+</div>
+</section>
+
+<section id="people">
+<h2 class="section-title">People &amp; society</h2>
+<p class="section-sub">Real scientists and institutions whose work already embodies this magazine's mission — accurate, sourced, and linked.</p>
+<div class="grid">
+<article class="story"><span class="eyebrow">Featured scientist</span><h3>Hayat Sindi</h3><p>Saudi biotechnologist and the first Gulf-born woman to earn a PhD in biotechnology from Cambridge. She holds patents in low-cost diagnostic devices, co-founded the nonprofit Diagnostics for All, and in 2011 launched the <em>i2 Institute</em> to mentor young Saudi innovators. She served on the Shura Council and is a UNESCO Goodwill Ambassador for science education.</p><a class="src" href="https://en.wikipedia.org/wiki/Hayat_Sindi" target="_blank" rel="noopener">Read more ↗</a></article>
+<article class="story"><span class="eyebrow">Science without borders</span><h3>SESAME, Jordan</h3><p>A CERN-style synchrotron light source in Allan, Jordan, built under UNESCO's auspices so scientists from historically opposed neighbors — including Cyprus, Egypt, Iran, Israel, Jordan, Pakistan, Palestine and Türkiye — could do physics, biology and materials research side by side. It opened to users in 2017 and remains one of the clearest working examples of science diplomacy in the region.</p><a class="src" href="https://www.sesame.org.jo/" target="_blank" rel="noopener">sesame.org.jo ↗</a></article>
+<article class="story"><span class="eyebrow">Gallery</span><h3>Science in pictures</h3><p>Photography and illustrations from the frontiers of discovery.</p><small>Coming soon</small></article>
+</div>
+</section>
+
+<section id="resources">
+<h2 class="section-title">Explore Arab science</h2>
+<p class="section-sub">A hand-checked directory of institutions and outlets actually covering Saudi and regional science today — the raw material this magazine draws on, so you don't have to wait for us to catch up.</p>
+<div class="res-grid">
+<div class="res-card"><h4>KAUST</h4><p>Saudi research university; home of the Red Sea Research Center and wide-ranging basic-science programs.</p><a class="visit" href="https://www.kaust.edu.sa/en/news" target="_blank" rel="noopener">kaust.edu.sa ↗</a></div>
+<div class="res-card"><h4>KACST</h4><p>King Abdulaziz City for Science and Technology — Saudi Arabia's national science and technology agency.</p><a class="visit" href="https://www.kacst.gov.sa" target="_blank" rel="noopener">kacst.gov.sa ↗</a></div>
+<div class="res-card"><h4>SDAIA</h4><p>Saudi Data &amp; AI Authority — leads national data and artificial-intelligence research policy.</p><a class="visit" href="https://sdaia.gov.sa/en" target="_blank" rel="noopener">sdaia.gov.sa ↗</a></div>
+<div class="res-card"><h4>Misk Foundation</h4><p>Non-profit backing Saudi youth in science, technology and entrepreneurship.</p><a class="visit" href="https://misk.org.sa/en/" target="_blank" rel="noopener">misk.org.sa ↗</a></div>
+<div class="res-card"><h4>SESAME</h4><p>Regional synchrotron light-source facility in Jordan, run as a cross-border science collaboration.</p><a class="visit" href="https://www.sesame.org.jo/" target="_blank" rel="noopener">sesame.org.jo ↗</a></div>
+<div class="res-card"><h4>Saudi Press Agency (English)</h4><p>Saudi Arabia's official state news agency, including science, technology and research announcements.</p><a class="visit" href="https://www.spa.gov.sa/en" target="_blank" rel="noopener">spa.gov.sa ↗</a></div>
+<div class="res-card"><h4>Arab News — Science</h4><p>Daily Saudi and regional science and technology coverage.</p><a class="visit" href="https://www.arabnews.com/tag/science" target="_blank" rel="noopener">arabnews.com ↗</a></div>
+<div class="res-card"><h4>Al-Fanar Media</h4><p>Independent journalism on Arab higher education and research — funding, policy and the people doing the work.</p><a class="visit" href="https://al-fanarmedia.org/" target="_blank" rel="noopener">al-fanarmedia.org ↗</a></div>
+</div>
+</section>
+
+<section id="news">
+<h2 class="section-title">Newsroom</h2>
+<div class="note">
+<p>Original, editorially reviewed stories are still in development and will appear here after review — we won't post anything we haven't checked against a primary source.</p>
+<p><strong>In the meantime:</strong> the directory above is where Arab science news is actually being published day to day. The longer-term plan is a lightweight automated process — not a human editor — that periodically scans outlets like these for Saudi- and Arab-region science stories and surfaces short, clearly attributed summaries here, always linking back to the original reporting. That pipeline does not exist yet; this note will be replaced once it's live.</p>
+</div>
+</section>
+
+<section id="about">
+<h2 class="section-title">About the magazine</h2>
+<p>An English-language online science magazine in development, exploring fundamental and emerging sciences and their connections to technology, history, culture, education and society. Our aim is to make scientific discoveries accessible to a global audience and highlight research across Saudi Arabia and the wider Arab world.</p>
+<p>Editorial principle: accuracy, original sources, independent coverage and transparent attribution. Every factual claim on this page links to its source.</p>
+</section>
+
 <footer class="footer">{{ page.title | escape }} · Prototype · Not an official publication of any university or research institution.</footer>
 </main></body></html>
