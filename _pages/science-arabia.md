@@ -27,7 +27,7 @@ a:focus-visible{outline:3px solid #b77a20;outline-offset:4px}
 .hero{margin:28px 0 40px;background:var(--sand);display:grid;grid-template-columns:1.2fr 1fr;min-height:350px}
 .hero-copy{padding:clamp(24px,5vw,58px);align-self:center}
 .hero-art{background:#123c43;display:grid;place-items:center;min-height:250px;overflow:hidden}
-.hero-art svg{width:100%;height:auto;max-height:360px}
+.hero-art img{width:100%;height:100%;object-fit:cover;display:block;align-self:stretch;justify-self:stretch}
 .eyebrow{color:var(--accent);font-size:12px;font-weight:750;letter-spacing:.12em;text-transform:uppercase}
 .hero h2{font:700 clamp(32px,4.5vw,56px)/1.06 Georgia,serif;margin:14px 0}
 .section-title{font:700 32px/1.2 Georgia,serif;border-top:2px solid var(--ink);padding-top:16px;margin:42px 0 20px}
@@ -47,7 +47,7 @@ a:focus-visible{outline:3px solid #b77a20;outline-offset:4px}
 .note p{margin:0 0 10px}
 .note p:last-child{margin-bottom:0}
 .footer{margin-top:50px;border-top:1px solid var(--line);padding:28px 0 48px;font-size:14px;color:var(--muted)}
-@media(max-width:720px){.hero,.grid{grid-template-columns:1fr}.res-grid{grid-template-columns:1fr 1fr}.wrap{padding:0 18px}.hero-art{order:-1;min-height:180px}.hero-art svg{max-height:230px}}
+@media(max-width:720px){.hero,.grid{grid-template-columns:1fr}.res-grid{grid-template-columns:1fr 1fr}.wrap{padding:0 18px}.hero-art{order:-1;min-height:180px;max-height:230px}}
 @media(max-width:480px){.res-grid{grid-template-columns:1fr}}
 </style>
 </head>
@@ -62,7 +62,7 @@ a:focus-visible{outline:3px solid #b77a20;outline-offset:4px}
 <p>Exploring scientific discoveries, the people behind them, and their connections to culture and everyday life — from Arabia to the world. Below is a growing, hand-checked directory of real institutions and outlets actually publishing Arab science right now, alongside original explainers in progress.</p>
 <a href="#resources">Explore the directory</a>
 </div>
-<div class="hero-art"><svg viewBox="0 0 420 320" role="img" aria-label="Abstract illustration of intersecting orbits"><g fill="none" stroke="#77c9bc" stroke-width="1.5"><circle cx="210" cy="160" r="118"/><circle cx="210" cy="160" r="85"/><ellipse cx="210" cy="160" rx="170" ry="52" transform="rotate(35 210 160)"/><ellipse cx="210" cy="160" rx="170" ry="52" transform="rotate(-35 210 160)"/><ellipse cx="210" cy="160" rx="170" ry="52" transform="rotate(90 210 160)"/></g><g fill="#f0cb87"><circle cx="210" cy="160" r="9"/><circle cx="111" cy="93" r="5"/><circle cx="346" cy="245" r="6"/><circle cx="210" cy="42" r="4"/></g></svg></div>
+<div class="hero-art"><img src="/images/science-arabia-hero.jpg" alt="AI-generated illustration of a star-filled night sky, with the Milky Way, over Arabian desert dunes" loading="eager"></div>
 </section>
 
 <section id="topics">
