@@ -154,7 +154,7 @@ a:focus-visible{outline:3px solid #b77a20;outline-offset:4px}
 </div>
 {% endif %}
 <div class="note">
-<p><strong>Planned next — research digest:</strong> have an AI agent read and summarize notable papers recently published by professors at leading Saudi universities, starting with KFUPM and KAUST, in plain language for a general audience, always linking back to the original paper. Not built yet — noted here so the idea isn't lost.</p>
+<p><strong>Planned next — research digest:</strong> Summary of notable papers recently published by researchers at leading Saudi universities, in plain language for a general audience, always linking back to the original paper.</p>
 </div>
 </section>
 
