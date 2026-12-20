@@ -5,7 +5,7 @@ permalink: /
 author_profile: true
 ---
 
-Hello! I'm **Dr. Wasikul Islam**, an Experimental Particle Physicist at **CERN (Switzerland)**, an Assistant Professor of Physics at **[KFUPM (KSA)](https://physics.kfupm.edu.sa/People/faculty/faculty-details/wasikul.islam)**, and a Visiting Researcher at the **University of Wisconsin–Madison (USA)**. Over the last 11 years, I have been a member of the ATLAS Experiment at the Large Hadron Collider(LHC) at CERN. For the last 3 years, I was a Visiting Research Affiliate at **SLAC National Accelerator Laboratory, Stanford University (USA)**.
+Hello! I'm **Dr. Wasikul Islam**, an Experimental Particle Physicist at **CERN (Switzerland)**, an Assistant Professor of Physics at **[KFUPM (KSA)](https://physics.kfupm.edu.sa/People/faculty/faculty-details/wasikul.islam)**, and an Honorary Associate at the **University of Wisconsin–Madison (USA)**. Over the last 11 years, I have been a member of the ATLAS Experiment at the Large Hadron Collider(LHC) at CERN. For the last 3 years, I was a Visiting Research Affiliate at **SLAC National Accelerator Laboratory, Stanford University (USA)**.
 
 I recently established a research group in Experimental Particle Physics at KFUPM. More details about my group can be found at [this link](https://wasikatcern.github.io/KFUPM-ATLAS).
 
